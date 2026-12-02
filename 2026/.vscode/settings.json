@@ -2,5 +2,27 @@
 	"deno.enable": true,
 	"deno.lint": true,
 	"editor.defaultFormatter": "denoland.vscode-deno",
-	"editor.formatOnSave": true
+	"editor.formatOnSave": true,
+
+	// Classic IntelliSense only: no AI ghost-text completions in this folder.
+	// Cursor Tab matches languages exactly (no wildcards), so list every language used here.
+	"cursor.cpp.disabledLanguages": [
+		"typescript",
+		"typescriptreact",
+		"javascript",
+		"json",
+		"jsonc",
+		"markdown",
+		"plaintext",
+		"shellscript",
+		"yaml",
+		"properties",
+		"ignore",
+		"editorconfig"
+	],
+	"editor.inlineSuggest.enabled": false,
+
+	// The suggestion list (variables in scope, members, imports) from Deno's language server.
+	"editor.quickSuggestions": { "other": "on", "comments": "off", "strings": "off" },
+	"editor.suggestOnTriggerCharacters": true
 }
