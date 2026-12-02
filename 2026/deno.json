@@ -1,0 +1,27 @@
+{
+	"tasks": {
+		"test": "deno test",
+		"test:watch": "deno test --watch",
+		"check": "deno check .",
+		"lint": "deno lint",
+		"fmt": "deno fmt",
+		"fmt:check": "deno fmt --check",
+		"day": "deno run --env-file=.env --allow-read --allow-write --allow-env --allow-net=adventofcode.com scripts/setupDay.ts"
+	},
+	"fmt": {
+		"useTabs": true,
+		"lineWidth": 120,
+		"singleQuote": true,
+		"exclude": ["**/*.txt"]
+	},
+	"lint": {
+		"rules": {
+			"tags": ["recommended"]
+		}
+	},
+	"imports": {
+		"@std/cli": "jsr:@std/cli@^1.0.32",
+		"@std/data-structures": "jsr:@std/data-structures@^1.1.3",
+		"@std/expect": "jsr:@std/expect@^1.0.20"
+	}
+}
